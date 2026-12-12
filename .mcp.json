@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dnaobs": {
+      "type": "http",
+      "url": "https://dnaobs.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "dnaobs",
+  "description": "Public DNAObs help guides, file-format checks and service availability. Read-only: cannot send, publish, delete, pay or change anything, and does not accept DNA files, read reports or interpret genomes.",
+  "owner": {
+    "name": "YOURF SAS"
+  },
+  "plugins": [
+    {
+      "name": "dnaobs",
+      "source": "./",
+      "description": "Public DNAObs help guides, file-format checks and service availability. Read-only: cannot send, publish, delete, pay or change anything, and does not accept DNA files, read reports or interpret genomes."
+    }
+  ]
+}

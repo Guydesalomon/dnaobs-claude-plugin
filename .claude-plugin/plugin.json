@@ -1,6 +1,6 @@
 {
   "name": "dnaobs",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Public DNAObs help guides, file-format checks and service availability. Read-only: cannot send, publish, delete, pay or change anything, and does not accept DNA files, read reports or interpret genomes.",
   "author": {
     "name": "YOURF SAS"
